@@ -20,5 +20,5 @@ Welcome to the documentation of the LEVELUP system for managing chess clubs in s
 ---
 
 ## 📌 Usage Guide
-1. All documents are located in the `docs/` directory of the repository.
+1. All documents are located in the `Initial-Project-Specification/` directory of the repository.
 2. Click on the links to view the documents.
