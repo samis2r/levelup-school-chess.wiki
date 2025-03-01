@@ -9,14 +9,14 @@
 [📂 צפה במסמך](../blob/main/Initial-Project-Specification/use-case-uml.pdf)
 
 📌 **Use Case Templates**  
-[📂 צפה במסמך](../blob/main/Initial-Project-Specification/Use case template.docx)
+[📂 צפה במסמך](../blob/main/Initial-Project-Specification/Use-case-template.docx)
 
 📌 **דרישות המערכת (Requirements)**  
   [📂 צפה במסמך](../blob/Initial-Project-Specification/requirments.pdf)  
 
 
 📌 **הערכת סיכונים (Risk Assessment)**  
-[📂 צפה במסמך](../blob/main/Initial-Project-Specification/risk management.jpeg)
+[📂 צפה במסמך](../blob/main/Initial-Project-Specification/risk-management.jpeg)
 
 ---
 
