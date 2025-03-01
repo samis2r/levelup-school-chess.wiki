@@ -12,7 +12,7 @@
 [📂 צפה במסמך](../blob/main/Initial-Project-Specification/Use-case-template.docx)
 
 📌 **דרישות המערכת (Requirements)**  
-  [📂 צפה במסמך](../blob/Initial-Project-Specification/requirments.pdf)  
+  [📂 צפה במסמך](../blob/main/Initial-Project-Specification/requirments.pdf)  
 
 
 📌 **הערכת סיכונים (Risk Assessment)**  
