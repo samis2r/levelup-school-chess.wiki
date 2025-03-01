@@ -9,7 +9,7 @@ Welcome to the documentation of the LEVELUP system for managing chess clubs in s
 [📂 View Document](../blob/main/Initial-Project-Specification/use-case-uml.pdf)
 
 📌 **Use Case Templates**  
-[📂 View Document](../blob/main/Initial-Project-Specification/Use-case-template.docx)
+[📂 View Document](../blob/main/Initial-Project-Specification/Use-case-template.pdf)
 
 📌 **System Requirements**  
 [📂 View Document](../blob/main/Initial-Project-Specification/requirments.pdf)  
