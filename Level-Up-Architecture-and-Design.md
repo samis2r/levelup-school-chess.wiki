@@ -2,8 +2,8 @@
 
 # System Architecture Overview
 
-![levelup_architecture (1)](https://github.com/user-attachments/assets/16f13201-8485-4fb4-85ff-ec7946d22f82)
 
+![LEVELUP_ARCH](https://github.com/user-attachments/assets/d3f819bf-864d-494d-88f1-74bbb6ecdf41)
 
 ## Client Layer
 The **Client Layer** is responsible for all the user-facing interfaces that allow interaction with the application. This layer supports both desktop and mobile browsers, providing a seamless experience across devices. Users, including Guests, Trainers, and Admins, access different features of the system, such as viewing organizational information, browsing the gallery and events, submitting registration forms, and receiving notifications.
