@@ -3,7 +3,7 @@
 # System Architecture Overview
 
 
-![LEVELUP_ARCH](https://github.com/user-attachments/assets/d3f819bf-864d-494d-88f1-74bbb6ecdf41)
+![ARCHITECTURE drawio](https://github.com/user-attachments/assets/ff86b60d-1d1c-42cf-913a-e90a0a436f4b)
 
 ## Client Layer
 The **Client Layer** is responsible for all the user-facing interfaces that allow interaction with the application. This layer supports both desktop and mobile browsers, providing a seamless experience across devices. Users, including Guests, Trainers, and Admins, access different features of the system, such as viewing organizational information, browsing the gallery and events, submitting registration forms, and receiving notifications.
