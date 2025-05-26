@@ -4,4 +4,4 @@ This page contains the test plan prepared as part of our software quality assura
 
 We designed and documented at least 10 different test cases (excluding Login), based on a formal template presented during class.
 
-[assignment2.pdf](https://github.com/user-attachments/files/20443409/assignment2.pdf)
+[Test-plan.pdf](https://github.com/user-attachments/files/20443461/Test-plan.pdf)
