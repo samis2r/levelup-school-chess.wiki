@@ -1,6 +1,3 @@
-
-As part of our academic course, we developed a management system for a nonprofit organization that runs chess clubs in schools and private groups.
-
 This presentation includes:
 
 1. 🎯 Introduction – about the organization and project goals  
