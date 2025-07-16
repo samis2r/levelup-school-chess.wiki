@@ -36,7 +36,7 @@ The Level Up Chess Management System is a secure online platform that centralize
 No installation required - the system is fully web-based and accessible through any modern browser.
 
 ### For Developers and System Maintenance
-**Complete installation guide**: → [Installation Guide](../docs/installation-guide.md)
+**Complete installation guide**: → [Installation Guide](../docs/installation_guide.md)
 
 **Repository**: [GitHub - Level Up Chess System](https://github.com/amman1910/levelup-school-chess)
 
@@ -76,7 +76,7 @@ Trainers have access to essential tools for managing their classes:
 - **Student Management**: Tracking assigned students and their development
 - **Communication**: Receiving notifications and messages from administrators
 
-**Detailed Trainer Instructions**: → [Complete User and Administrator Guide](../docs/user-admin-guide.md)
+**Detailed Trainer Instructions**: → [Complete User and Administrator Guide](../docs/user-guide.md)
 
 ### Public Users (Guests)
 
@@ -156,12 +156,7 @@ The public website serves visitors and potential students:
 
 ### Technical Resources
 - **[Technical Documentation](Technical-Documentation)**: Complete system architecture and implementation details
-- **[Database Schema](Database-Schema)**: Firestore collections and data structure
-- **[System Architecture](System-Architecture)**: Application design and component relationships
 
-### User Guides
-- **[Complete User and Administrator Guide](../docs/user-admin-guide.md)**: Comprehensive instructions for all user types
-- **[Installation Guide](../docs/installation-guide.md)**: Setup instructions for development and deployment
 
 ---
 
