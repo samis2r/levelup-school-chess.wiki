@@ -36,7 +36,7 @@ The Level Up Chess Management System is a secure online platform that centralize
 No installation required - the system is fully web-based and accessible through any modern browser.
 
 ### For Developers and System Maintenance
-**Complete installation guide**: → [Installation Guide](../docs/installation_guide.md)
+**Complete installation guide**: → [Installation Guide](../blob/main/docs/installation_guide.md)
 
 **Repository**: [GitHub - Level Up Chess System](https://github.com/amman1910/levelup-school-chess)
 
