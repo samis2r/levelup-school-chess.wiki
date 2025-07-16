@@ -76,7 +76,7 @@ Trainers have access to essential tools for managing their classes:
 - **Student Management**: Tracking assigned students and their development
 - **Communication**: Receiving notifications and messages from administrators
 
-**Detailed Trainer Instructions**: → [Complete User and Administrator Guide](../docs/user-guide.md)
+**Detailed Trainer Instructions**: → [Complete User and Administrator Guide](../blob/main/docs/user-guide.md)
 
 ### Public Users (Guests)
 
@@ -89,7 +89,7 @@ The public website serves visitors and potential students:
 - **Gallery Viewing**: Browsing photos of chess activities and events
 - **News and Events**: Staying updated with latest announcements
 
-**Public Website Usage**: → [Complete User and Administrator Guide](../docs/user-admin-guide.md)
+**Public Website Usage**: → [Complete User and Administrator Guide](../blob/main/docs/user-guide.md)
 
 ---
 
@@ -150,12 +150,6 @@ The public website serves visitors and potential students:
 - Browser and device information
 - User account affected
 
----
-
-## Additional Documentation
-
-### Technical Resources
-- **[Technical Documentation](Technical-Documentation)**: Complete system architecture and implementation details
 
 
 ---
