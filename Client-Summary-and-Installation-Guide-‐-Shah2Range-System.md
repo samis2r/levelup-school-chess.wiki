@@ -31,7 +31,7 @@ The Level Up Chess Management System is a secure online platform that centralize
 ## 3. Installation Instructions
 
 ### For End Users
-**Live System Access**: [https://levelup-chess.firebaseapp.com](https://levelup-chess.firebaseapp.com/)
+**Live System Access**: [https://levelup-chess.web.app](https://levelup-chess.web.app/)
 
 No installation required - the system is fully web-based and accessible through any modern browser.
 
