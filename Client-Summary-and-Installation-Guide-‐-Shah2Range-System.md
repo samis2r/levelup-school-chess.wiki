@@ -56,7 +56,7 @@ The administrator role is critical for ongoing system maintenance and operation:
 - **Permission Management**: Controlling access to materials and system functions
 - **System Monitoring**: Overseeing user activity and system performance
 
-**Detailed Administrator Guide**: → [Complete User and Administrator Guide](..../blob/main/docs/user-guide.md)
+**Detailed Administrator Guide**: → [Complete User and Administrator Guide](../blob/main/docs/user-guide.md)
 
 #### Permission Management
 Permissions are managed through object assignments during form completion:
@@ -64,7 +64,7 @@ Permissions are managed through object assignments during form completion:
 - **Material Access**: When uploading materials, administrators select which trainers have access
 - **Student Assignment**: Students are assigned to classes and trainers through the admin interface
 
-**Technical Implementation**: → [Technical Documentation](..../blob/main/docs/technical_documentation.md)
+**Technical Implementation**: → [Technical Documentation](../blob/main/docs/technical_documentation.md)
 
 ### Trainer Functions
 
